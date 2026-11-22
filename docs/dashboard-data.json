@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-21T06:02:08Z",
+  "generated": "2026-11-22T05:34:36Z",
   "environments": [
     "DEV",
     "PRD",
@@ -1950,7 +1950,7 @@
             "PRD": {
               "deploy": null,
               "logLevel": null,
-              "runtimeStatus": "ERROR",
+              "runtimeStatus": "STARTED",
               "runtimeVersion": "1.0.22"
             },
             "TST": {
