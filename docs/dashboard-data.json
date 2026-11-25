@@ -1,28 +1,14 @@
 {
-  "generated": "2026-11-24T08:51:01Z",
+  "generated": "2026-11-25T07:28:20Z",
   "environments": [
     "DEV",
     "PRD",
     "TST"
   ],
   "environmentUrls": {
-    "PRD": "",
-    "TST": ""
+    "PRD": ""
   },
   "packages": [
-    {
-      "id": "AcorelDemo",
-      "name": "Acorel Demo",
-      "source": "btp",
-      "foundOnEnvironments": [
-        "TST"
-      ],
-      "gitConfig": {
-        "found": false,
-        "jsonFormat": null
-      },
-      "iflows": []
-    },
     {
       "id": "AdvancedEventMeshAdapterforSAPIntegrationSuite",
       "name": "Advanced Event Mesh Adapter for SAP Integration Suite",
@@ -6333,6 +6319,84 @@
         "jsonFormat": null
       },
       "iflows": [
+        {
+          "id": "EK.CM01_Event_Mesh_to_JMS_-_Case_Milestones_Async",
+          "name": "EK.CM01 Event Mesh to JMS - Case Milestones Async",
+          "source": "btp",
+          "hasGitConfig": false,
+          "environments": {
+            "DEV": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": null,
+              "runtimeVersion": null
+            },
+            "PRD": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": "NOT_DEPLOYED",
+              "runtimeVersion": ""
+            },
+            "TST": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": null,
+              "runtimeVersion": null
+            }
+          }
+        },
+        {
+          "id": "EK.CM02_JMS_to_Kafka_Edge_-_Case_Milestones_Power_Async",
+          "name": "EK.CM02 JMS to Kafka Edge - Case Milestones Power Async",
+          "source": "btp",
+          "hasGitConfig": false,
+          "environments": {
+            "DEV": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": null,
+              "runtimeVersion": null
+            },
+            "PRD": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": "NOT_DEPLOYED",
+              "runtimeVersion": ""
+            },
+            "TST": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": null,
+              "runtimeVersion": null
+            }
+          }
+        },
+        {
+          "id": "EK.CM03_JMS_to_Kafka_Edge_-_Case_Milestones_Uitgifte_Async",
+          "name": "EK.CM03 JMS to Kafka Edge - Case Milestones Uitgifte Async",
+          "source": "btp",
+          "hasGitConfig": false,
+          "environments": {
+            "DEV": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": null,
+              "runtimeVersion": null
+            },
+            "PRD": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": "NOT_DEPLOYED",
+              "runtimeVersion": ""
+            },
+            "TST": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": null,
+              "runtimeVersion": null
+            }
+          }
+        },
         {
           "id": "EK.EX01_Exstream_to_Aiven_Kafka_-_Communication_Async",
           "name": "EK.EX01 Exstream to Aiven Kafka - Communication Async",
@@ -15883,8 +15947,7 @@
       "name": "TEST",
       "source": "btp",
       "foundOnEnvironments": [
-        "PRD",
-        "TST"
+        "PRD"
       ],
       "gitConfig": {
         "found": true,
@@ -15912,8 +15975,8 @@
             "TST": {
               "deploy": "false",
               "logLevel": "INFO",
-              "runtimeStatus": "NOT_DEPLOYED",
-              "runtimeVersion": ""
+              "runtimeStatus": null,
+              "runtimeVersion": null
             }
           }
         },
@@ -15938,8 +16001,8 @@
             "TST": {
               "deploy": "false",
               "logLevel": "INFO",
-              "runtimeStatus": "NOT_DEPLOYED",
-              "runtimeVersion": ""
+              "runtimeStatus": null,
+              "runtimeVersion": null
             }
           }
         },
@@ -15964,8 +16027,8 @@
             "TST": {
               "deploy": "false",
               "logLevel": "INFO",
-              "runtimeStatus": "NOT_DEPLOYED",
-              "runtimeVersion": ""
+              "runtimeStatus": null,
+              "runtimeVersion": null
             }
           }
         }
@@ -15973,8 +16036,8 @@
     }
   ],
   "summary": {
-    "btpPackageCount": 93,
+    "btpPackageCount": 92,
     "gitOnlyPackageCount": 0,
-    "totalPackageCount": 93
+    "totalPackageCount": 92
   }
 }
